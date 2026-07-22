@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Boost Lab</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#0d1117;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+header{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:rgba(0,0,0,.4);
+    backdrop-filter:blur(10px);
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#00e5ff;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:#00e5ff;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:100px 20px;
+    background:linear-gradient(135deg,#050816,#071a52,#0f3460);
+}
+
+.hero-content{
+    max-width:800px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+    color:#00e5ff;
+}
+
+.hero p{
+    font-size:22px;
+    line-height:1.8;
+    color:#ddd;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:40px;
+    padding:15px 40px;
+    background:#00e5ff;
+    color:#000;
+    text-decoration:none;
+    border-radius:40px;
+    font-size:18px;
+    font-weight:bold;
+    transition:.4s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    background:white;
+}
+
+.features{
+    padding:80px 10%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    background:#111827;
+}
+
+.card{
+    background:#1f2937;
+    padding:30px;
+    border-radius:15px;
+    transition:.4s;
+    text-align:center;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #00e5ff;
+}
+
+.card h2{
+    color:#00e5ff;
+    margin-bottom:15px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#000;
+    color:#aaa;
+}
+
+.circle{
+    position:fixed;
+    border-radius:50%;
+    background:rgba(0,229,255,.15);
+    animation:float 12s infinite linear;
+}
+
+.circle:nth-child(1){
+    width:250px;
+    height:250px;
+    left:-100px;
+    top:100px;
+}
+
+.circle:nth-child(2){
+    width:180px;
+    height:180px;
+    right:-70px;
+    bottom:120px;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0px) rotate(0deg);
+    }
+    100%{
+        transform:translateY(-40px) rotate(360deg);
+    }
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+padding:20px;
+}
+
+nav ul{
+margin-top:15px;
+gap:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero h1{
+font-size:42px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<div class="circle"></div>
+<div class="circle"></div>
+
+<header>
+
+<div class="logo">Digital Boost Lab</div>
+
+<nav>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Projects</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Welcome to Digital Boost Lab</h1>
+
+<p>
+We Experiment. We Boost. You Grow.
+<br><br>
+Digital Boost Lab helps businesses grow through Digital Marketing,
+Web Development, Branding, SEO, AI Automation, Social Media Marketing,
+Content Creation, and Creative Design Solutions.
+</p>
+
+<a href="#" class="btn" onclick="showMessage()">Get Started</a>
+
+</div>
+
+</section>
+
+<section class="features">
+
+<div class="card">
+<h2>Digital Marketing</h2>
+<p>Powerful marketing campaigns that increase your sales and brand awareness.</p>
+</div>
+
+<div class="card">
+<h2>Web Development</h2>
+<p>Modern responsive websites with clean UI and high performance.</p>
+</div>
+
+<div class="card">
+<h2>SEO Optimization</h2>
+<p>Rank higher on Google and attract more customers organically.</p>
+</div>
+
+<div class="card">
+<h2>AI Solutions</h2>
+<p>Automate your business with the latest Artificial Intelligence technologies.</p>
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Digital Boost Lab. All Rights Reserved.
+</p>
+
+</footer>
+
+<script>
+
+window.onload=function(){
+
+console.log("Welcome to Digital Boost Lab");
+
+}
+
+function showMessage(){
+
+alert("Thank you for choosing Digital Boost Lab!");
+
+}
+
+document.querySelectorAll("a").forEach(anchor=>{
+
+anchor.addEventListener("click",function(e){
+
+if(this.getAttribute("href")=="#"){
+
+e.preventDefault();
+
+window.scrollTo({
+top:0,
+behavior:"smooth"
+});
+
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
